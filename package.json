@@ -1,0 +1,24 @@
+{
+  "name": "tg-selfbot-scaffold",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js + gramJS self-bot scaffold with Bot API helper UI",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon --quiet index.js",
+    "lint": "echo \"(optional) add your linter here\""
+  },
+  "dependencies": {
+    "fs-extra": "*",
+    "node-telegram-bot-api": "*",
+    "telegram": "*"
+  },
+  "devDependencies": {
+    "nodemon": "*"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
